@@ -139,8 +139,6 @@ Step | Command | Description
 7 | python manage.py runserver | Starts the local development server
 
 
-<hr>
-<p>Would you like me to format this version for <strong>Markdown-style wiki (e.g., GitHub or Notion)</strong> or <strong>plain-text wiki (like MediaWiki or DokuWiki)</strong>?<br>
-I can adapt the syntax for your specific platform.</p></body></html><!--EndFragment-->
+</body></html><!--EndFragment-->
 </body>
 </html>
